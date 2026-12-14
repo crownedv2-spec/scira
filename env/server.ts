@@ -4,6 +4,7 @@ import { z } from 'zod';
 
 
 export const serverEnv = createEnv({
+  skipValidation: true,
   server: {
     XAI_API_KEY: z.string().min(1),
     OPENAI_API_KEY: z.string().min(1),
